@@ -1,0 +1,30 @@
+# Unreal Engine generated files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Visual Studio
+.vs/
+
+# Build logs
+*.log
+
+# Visual Studio user files
+*.opensdf
+*.sdf
+*.suo
+*.user
+*.userprefs
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Unreal backups
+Backup/
+
+# Large environment/marketplace assets
+Content/Smugglers_cove/
+Content/Village/
+Content/StarterContent/
